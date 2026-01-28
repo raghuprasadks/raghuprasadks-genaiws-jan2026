@@ -1,0 +1,96 @@
+Agenda:
+1. Introduction to Generative AI
+AI - Data,Computing,Algorithms (open source)
+Machine Learning
+Data,training,testing,model
+Deep Learning - biological neuron
+ANN
+CNN
+RNN
+NLP - Natural Language Processing
+Generative AI
+Generating next work
+Summarization
+classification
+language translation
+image/audio generation
+chat
+
+Doctor suggests to eat one apple every  day.
+Apple stocks are going up.
+India is the second largest exporter of
+apple mobile phone.
+Transformer architecture
+Attention Is All You Need
+
+prompt
+Doctor suggests to eat one apple every  day.
+Step 1 - Tokenization
+giving a number to a word
+Doctor - 1000
+Suggests - 2700
+to - 56
+Step 2 - Embedding (static embedding)
+converting token into set of numbers
+which gives some context about the word
+Doctor - 1000
+[0.5,0.6,0.7,.9]
+Step 3 - Contextual embedding
+A cat chased a mouse. It ran fast.However cat
+is able to catch it.
+Matrix multiplication
+Key,Query and value
+Attention value
+Step 4 - Parallel processing
+
+kaushalya.tech
+git
+repositories
+genaiws-jan2026
+reference.txt
+https://poloclub.github.io/transformer-explainer/
+2. Large Language Models
+3. Working of Large Language Models(LLM's)
+4. Transformer Architecture
+5. Interfacing with LLM's programmatically
+Programs under chatbot folder
+
+1-cohere-gettingstarted.py
+2-cohere-commandlinebot.py
+
+command prompt
+git clone https://github.com/raghuprasadks/genaiws-jan2026.git
+
+check whether python is installed
+go to command prompt
+python --version 
+
+download python 3.12.6 (windows 64-bit)
+
+https://www.python.org/downloads/windows/
+
+type idle in search window
+you will get different versions of python
+click the version required for you
+File->Save As
+copy the path
+C:\Users\lenovo\AppData\Local\Programs\Python\Python312
+C:\Users\lenovo\AppData\Local\Programs\Python\Python312\Scripts
+
+
+download visual studio code community edition
+
+open terminal in visual studio code
+
+to set virtual environment
+
+python -m venv venv1
+activate virtual environment
+
+pip install cohere
+
+
+
+
+
+

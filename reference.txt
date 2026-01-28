@@ -1,0 +1,20 @@
+https://nnfs.io/bkr/
+https://nnfs.io/neural_network_animations
+https://playground.tensorflow.org/
+https://poloclub.github.io/transformer-explainer/
+https://www.geeksforgeeks.org/machine-learning/activation-functions-neural-networks/
+https://docs.trychroma.com/docs/overview/getting-started
+https://huggingface.co/docs/hub/spaces-sdks-streamlit
+https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/
+
+https://www.youtube.com/watch?v=IHZwWFHWa-w
+
+API - Application programming interface
+
+cohere
+Sign Up
+https://cohere.com/
+Copy the api key
+open google colab in chrome browser
+
+
