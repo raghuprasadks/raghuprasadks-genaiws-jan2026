@@ -87,7 +87,10 @@ to set virtual environment
 python -m venv venv1
 activate virtual environment
 
-pip install cohere
+pip install cohere python-dotenv streamlit
+
+streamlit run chatbot\3-cohere-streamlit.py
+
 
 
 

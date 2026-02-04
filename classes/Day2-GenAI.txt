@@ -1,0 +1,51 @@
+Agenda:
+1. Huggingface
+huggingface.co
+Sign Up
+Login
+Models
+Tasks,Programming languages
+Datasets
+
+Spacers->Language Translation->NLLB
+https://huggingface.co/spaces/WeShopAI/WeShopAI-Virtual-Try-On
+
+Steps to deploy an application on Spacers
+
+1.Click New Space
+
+Name : fdpcoherechatbot
+select space sdk: Docker
+Streamlit
+<Create spacer>
+
+Check the default application
+
+Files->
+click on requirements.txt
+edit
+keep following  libraries
+cohere
+streamlit
+<commit>
+
+https://huggingface.co/spaces/raghuprasadks/fdpcoherechatbot
+
+2. Programs using llm's
+Download programs from the git.
+Find the programs under programs->llm folder
+activate virtual environment
+venv1\Scripts\activate
+pip install gensim
+3. Retrieval Augmented Generation (RAG)
+
+4. Vector Database - Chroma DB
+https://www.trychroma.com/
+
+https://ekaushalya.kaushalya.tech/
+
+
+
+
+
+
